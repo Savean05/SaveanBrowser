@@ -20,8 +20,8 @@ android {
         applicationId = "com.example.saveanbrowser"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         buildConfigField("String", "DEFAULT_LOGIN_EMAIL", "\"${localProp("savean.login.email")}\"")
         buildConfigField("String", "DEFAULT_LOGIN_PASSWORD", "\"${localProp("savean.login.password")}\"")
